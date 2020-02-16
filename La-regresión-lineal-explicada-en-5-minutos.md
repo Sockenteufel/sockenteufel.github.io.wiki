@@ -21,11 +21,11 @@ Entonces, ¿cómo encuentras la línea de mejor ajuste? Averigüémoslo.
 
 ![](https://miro.medium.com/max/1138/0*8Y4Lgp2Hw9_zjZJF.png)
 
-Vamos a centrarnos en la r**egresión lineal simple**. La línea de mejor ajuste, o la ecuación que representa los datos, se encuentra minimizando la distancia cuadrada entre los puntos y la línea de mejor ajuste, también llamada **error al cuadrado**.
+Vamos a centrarnos en la **regresión lineal simple**. La línea de mejor ajuste, o la ecuación que representa los datos, se encuentra minimizando la distancia cuadrada entre los puntos y la línea de mejor ajuste, también llamada **error al cuadrado**.
 
 Para dar un ejemplo, hay dos "línea de mejor ajuste" que se muestran arriba, la línea roja y la línea verde. Observa cómo el error (las líneas verdes entre la línea de mejor ajuste y los puntos) es mucho mayor que la línea roja. El objetivo de la regresión es encontrar una ecuación en la que la suma de los errores se minimice.
 
-Si quieres saber las matemáticas que hay detrás, puedes ver los videos de la Academia Khan aquí, donde encuentran las derivadas parciales de m y b.
+Si quieres saber las matemáticas que hay detrás, puedes ver los videos de la Academia Khan [aqui](https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/more-on-regression/v/squared-error-of-regression-line), donde encuentran las derivadas parciales de m y b.
 
 Si quieres usar la regresión lineal simple, puedes usar la clase de Regresión Lineal de la biblioteca de scikit-learn.
 ~~~
@@ -55,7 +55,7 @@ poly_reg = PolynomialFeatures(degree = n) #where n is equal to the number of deg
 
 ## Ejemplo: Predicción de la esperanza de vida media
 
-Para demostrar cómo construir un modelo de regresión en Python, utilicé el conjunto de datos de la 'Expectativa de Vida (OMS) en Kaggle aquí. Mi objetivo era crear un modelo que pudiera predecir la expectativa de vida media de una persona en un país determinado en un año determinado basado en una serie de variables. Tengan en cuenta que este es un modelo muy básico - mi próximo post pasará por diferentes métodos para mejorar un modelo de regresión.
+Para demostrar cómo construir un modelo de regresión en Python, utilicé el conjunto de datos de la 'Expectativa de Vida (OMS) en Kaggle [aqui](https://www.kaggle.com/kumarajarshi/life-expectancy-who). Mi objetivo era crear un modelo que pudiera predecir la expectativa de vida media de una persona en un país determinado en un año determinado basado en una serie de variables. Tengan en cuenta que este es un modelo muy básico - mi próximo post pasará por diferentes métodos para mejorar un modelo de regresión.
 
 En cuanto a la preparación de los datos, más o menos seguí los pasos que expuse en mis entradas del blog de la AED.
 
